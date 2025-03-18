@@ -30,7 +30,8 @@ NoteApplication/
 │── README.md
 ```
 
-## Technologies Used
+## Technologies Used:
+Uses MVVM architecture and Clean Architecture.
 - **Programming Language**: Kotlin, Jetpack Compose
 - **Framework**: Android SDK
 - **Libraries**: Room, LiveData, ViewModel, Navigation, etc.
